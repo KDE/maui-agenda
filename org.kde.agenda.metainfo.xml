@@ -30,6 +30,7 @@
   <name xml:lang="tr">Ajanda</name>
   <name xml:lang="ug">كۈنتەرتىپ</name>
   <name xml:lang="uk">Порядок денний</name>
+  <name xml:lang="uz">Agenda</name>
   <name xml:lang="zh-CN">日程</name>
   <name xml:lang="zh-TW">Agenda</name>
   <summary>Calendar and events manager</summary>
@@ -59,6 +60,7 @@
   <summary xml:lang="tr">Takvim ve etkinlik yöneticisi</summary>
   <summary xml:lang="ug">يىلنامە ۋە پائالىيەت باشقۇرغۇچ</summary>
   <summary xml:lang="uk">Засіб керування календарем та подіями</summary>
+  <summary xml:lang="uz">Taqvim va tadbirlar boşqaruvçisi</summary>
   <summary xml:lang="zh-CN">日历和活动管理器</summary>
   <summary xml:lang="zh-TW">行事曆與活動管理工具</summary>
   <description>
@@ -89,6 +91,7 @@
     <p xml:lang="tr">Etkinliklerinizi yönetin.</p>
     <p xml:lang="ug">پائالىيەت باشقۇرىدۇ.</p>
     <p xml:lang="uk">Керування вашими подіями.</p>
+    <p xml:lang="uz">Tadbirlaringizni boşqaring.</p>
     <p xml:lang="zh-CN">管理您的活动。</p>
     <p xml:lang="zh-TW">管理您的活動。</p>
   </description>
@@ -124,6 +127,7 @@
       <caption xml:lang="tr">Ajanda — Taşınabilir sürüm</caption>
       <caption xml:lang="ug">كۈنتەرتىپ - كۆچمە نەشرى</caption>
       <caption xml:lang="uk">Порядок денний – мобільна версія</caption>
+      <caption xml:lang="uz">Agenda — mobil versiya</caption>
       <caption xml:lang="zh-CN">日程-移动版本</caption>
       <caption xml:lang="zh-TW">Agenda - 行動版</caption>
       <image type="source" width="2899" height="2326">
